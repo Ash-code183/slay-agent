@@ -30,7 +30,7 @@ Claude Code:
 claude mcp add --transport http slay https://www.slay.money/api/mcp --header "Authorization: Bearer <your Slay API key>"
 ```
 
-Tools: `search_markets`, `get_order_book`, `get_quote`, `place_order`, `cancel_order`, `list_orders`, `get_account`.
+Tools: `search_markets`, `get_order_book`, `get_quote`, `practice_buy`, `practice_sell`, `practice_balance` (practice money, no real funds), `place_order`, `cancel_order`, `list_orders`, `get_account`.
 
 ## Before you trade
 

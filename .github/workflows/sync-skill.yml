@@ -1,0 +1,38 @@
+name: Sync skill
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch the current skill file
+        run: |
+          set -euo pipefail
+          mkdir -p skills/slay
+          curl -fsSL --retry 3 https://www.slay.money/skill.md -o skills/slay/SKILL.md.new
+          # Refuse anything that is not the skill file (for example an error page).
+          test -s skills/slay/SKILL.md.new
+          test "$(head -n 1 skills/slay/SKILL.md.new)" = "---"
+          mv skills/slay/SKILL.md.new skills/slay/SKILL.md
+
+      - name: Commit and push if it changed
+        run: |
+          set -euo pipefail
+          git config user.name "Pokemons"
+          git config user.email "129639189+Ash-code183@users.noreply.github.com"
+          git add skills/slay/SKILL.md
+          if git diff --cached --quiet; then
+            echo "No change to skills/slay/SKILL.md"
+          else
+            git commit -m "Sync skill from https://www.slay.money/skill.md"
+            git push
+          fi
