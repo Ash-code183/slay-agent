@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "money.slay/slay",
+  "title": "Slay",
+  "description": "Read and trade Polymarket and Hyperliquid HIP-4 prediction markets with one Slay API key.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.slay.money/ai",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.slay.money/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <your Slay API key> (create one at https://www.slay.money/api/keys). Optional for market search, quotes and order books; required to trade.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

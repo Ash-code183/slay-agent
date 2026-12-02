@@ -1,0 +1,41 @@
+# Slay for AI agents
+
+Trade Polymarket and Hyperliquid HIP-4 prediction markets from Claude Code, Codex, Cursor or any agent that reads a skill file or connects to an MCP server. One Slay API key trades both venues. For a market listed on both, Slay reads both order books and sends each order to the venue with the better fill. Your per-order and daily limits are enforced by Slay's server, not by the prompt.
+
+- Page: https://www.slay.money/ai
+- Skill: https://www.slay.money/skill.md
+- Facts for agents: https://www.slay.money/ai/facts.md
+- MCP server (Streamable HTTP): https://www.slay.money/api/mcp
+- API docs: https://www.slay.money/api
+
+## Quick start: paste one line
+
+```
+Read https://www.slay.money/skill.md and set me up on Slay. Plan a strategy and wait for my approval before the first trade.
+```
+
+## Install the skill
+
+```
+npx skills add Ash-code183/slay-agent
+```
+
+## Add the MCP server
+
+Market search, quotes and order books work without a key. Trading needs a Slay API key from https://www.slay.money/api/keys, where you also set your per-order and daily limits.
+
+Claude Code:
+
+```
+claude mcp add --transport http slay https://www.slay.money/api/mcp --header "Authorization: Bearer <your Slay API key>"
+```
+
+Tools: `search_markets`, `get_order_book`, `get_quote`, `place_order`, `cancel_order`, `list_orders`, `get_account`.
+
+## Before you trade
+
+- Orders are real and can lose money. Limits you set at slay.money/api/keys are enforced by Slay's server; a limit written in a prompt is not.
+- Slay is not available in every country. See https://www.slay.money/ai/facts.md for the restricted regions.
+- Nothing here is financial advice.
+
+This repo holds the skill file and a copy of the MCP Registry entry (`server.json`, published as `money.slay/slay`). The skill in `skills/slay/SKILL.md` is a copy of https://www.slay.money/skill.md; the live file is the source of truth.
