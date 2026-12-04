@@ -200,11 +200,14 @@ Tools:
 - practice_buy: buy with $1,000 of practice money, the same route as POST /api/trade/buy with paper true (key).
 - practice_sell: sell a practice position, the same route as POST /api/trade/sell with paper true (key).
 - practice_balance: the practice cash and positions, GET /api/trade/balance?paper=1 (key).
+- buy: REAL MONEY. Buy from the API wallet, the same route as POST /api/trade/buy without paper (key). preview: true checks only and places nothing.
+- sell: REAL MONEY. Sell from the API wallet, the same route as POST /api/trade/sell without paper (key). preview: true checks only.
+- wallet_balance: REAL MONEY. The API wallet's cash and positions, GET /api/trade/balance (key).
 - place_order: real money. The same body as POST /api/trade/order (key).
 - cancel_order: the same body as POST /api/trade/cancel (key).
 - list_orders: GET /api/trade/orders (key).
 - get_account: GET /api/trade/account (key).
 
-Start with the practice tools. Use place_order only when the person asks for real money.
+Start with the practice tools. Use buy, sell, wallet_balance or place_order only when the person asks for real money. Before a real order, show the plan (market, outcome, amount, venue, expected shares and price), get a yes, and use preview: true first when you can.
 
 The MCP tools call the same routes. They add no trading logic of their own.
