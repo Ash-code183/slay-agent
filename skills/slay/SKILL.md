@@ -61,7 +61,7 @@ Use practice money first. Use the main-account endpoints for real money, and the
 
 ## Reading markets (no key)
 
-- **GET https://www.slay.money/api/data/markets** lists every live market on both venues. Query: q (words in the title), venue (hyperliquid, polymarket or both), category, recur. Each market has id, url, title, category, venues, and options. Each option names its Hyperliquid side (coin, price) and its Polymarket side (token, price). Prices are 0 to 1, which is the probability.
+- **GET https://www.slay.money/api/data/markets** lists every live market on both venues. Query: q (words in the title, any order), venue (hyperliquid, polymarket or both), category, recur. Each market has id, url, title, category, venues, and options. Each option names its Hyperliquid side (coin, price) and its Polymarket side (token, price). Prices are 0 to 1, which is the probability. A price is null when the book gives no reliable one (a spread over 10 cents, or one side empty away from 0 or 1); reason says which. Never quote a probability for those.
 - **GET https://www.slay.money/api/trade/find?q=btc 5m** returns open markets that match the words, as the simple endpoints read them.
 - **GET https://www.slay.money/api/data/book?coin=#398270** (Hyperliquid side) or **?coin=pm:<token>** (Polymarket token) returns bids and asks, best first. Each level is {px, sz}: px is the price from 0 to 1, sz is shares. Up to 50 levels a side.
 
