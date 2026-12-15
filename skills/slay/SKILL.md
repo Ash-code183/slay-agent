@@ -31,7 +31,7 @@ Follow these in every session, in this order.
 
 Start with practice money. A person does steps 1 to 3. You check each one.
 
-1. The person signs in at https://www.slay.money with email, Google or Telegram. Practice orders need the account's trading wallet. Opening the app once sets it up.
+1. The person signs in at https://www.slay.money with email or Google. Practice orders need the account's trading wallet. Opening the app once sets it up.
 2. They open https://www.slay.money/api/keys and create an API key. The key is shown once. Leave "Read only" unticked: a read-only key cannot place practice orders. The key starts with spk_.
 3. Store the key in an environment variable, for example SLAY_API_KEY. Do not paste it into chat or a file.
 
