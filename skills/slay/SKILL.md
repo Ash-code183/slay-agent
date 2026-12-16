@@ -78,7 +78,7 @@ The answer has quotes.hyperliquid and quotes.polymarket (each present only when 
 - proceedsUsd: what a sell pays, after fees.
 - full: false when the book cannot take the whole amount.
 - worstPrice: the deepest price the order reaches. Use it as a sensible limit.
-- meetsMinimum: false when the venue's minimum is not met (Hyperliquid $10, Polymarket usually 5 shares).
+- meetsMinimum: false when the venue's minimum is not met (buys only: Hyperliquid $1, Polymarket usually 5 shares).
 - error: set when that venue has no book right now.
 
 ## Placing an order (main account)
