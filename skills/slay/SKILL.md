@@ -12,6 +12,8 @@ API reference (human): https://www.slay.money/api
 API reference (OpenAPI): https://www.slay.money/api/openapi.json
 Remote MCP server: https://www.slay.money/api/mcp
 
+Not covered here: Slay Agents, a hosted HIP-4 maker bot that Slay runs. It is a different product: https://www.slay.money/hip4-agents
+
 Slay logs each fetch of this file (path and user agent only, no IP, no key) so the team can see agent use.
 
 ## Rules
@@ -145,7 +147,7 @@ Success returns {"canceled":true}.
 ## Fees
 
 - Slay's fee is 0.15%. It is 0.135% for an account a friend invited.
-- Hyperliquid: buying outcome shares is free. Selling pays Slay's fee plus Hyperliquid's fee.
+- Hyperliquid: buying outcome shares pays Slay's fee. Selling pays Slay's fee plus Hyperliquid's fee.
 - Polymarket: the fee applies to each trade, on top of Polymarket's own fee.
 - The quote shows the exact amounts. Always quote before you place an order.
 
