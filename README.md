@@ -30,7 +30,16 @@ Claude Code:
 claude mcp add --transport http slay https://www.slay.money/api/mcp --header "Authorization: Bearer <your Slay API key>"
 ```
 
-Tools: `search_markets`, `get_order_book`, `get_quote`, `practice_buy`, `practice_sell`, `practice_balance` (practice money, no real funds), `place_order`, `cancel_order`, `list_orders`, `get_account`.
+Tools: `search_markets`, `get_order_book`, `get_quote` (no key); `practice_buy`, `practice_sell`, `practice_balance` (practice money, no real funds); `buy`, `sell`, `wallet_balance` (real money from the API wallet; `preview: true` checks without placing); `place_order`, `cancel_order`, `list_orders`, `get_account` (real money from the main account).
+
+## Guides
+
+- [HIP-4 trading bots: three ways to automate Hyperliquid outcome markets](https://www.slay.money/hip4-trading-bot): your own script with an API wallet, your own AI agent through MCP, or a hosted maker bot. Who holds the key in each, and what can go wrong.
+- [Trade Hyperliquid HIP-4 from an AI agent](https://www.slay.money/ai/hip4-agent)
+- [Hyperliquid HIP-4 fees](https://www.slay.money/hyperliquid-hip4-fees)
+- [Hyperliquid builder codes and referral codes](https://www.slay.money/hyperliquid-builder-codes-referral-codes): what each does, and what Slay sets and charges.
+- [Is there a HIP-4 airdrop?](https://www.slay.money/hip4-airdrop): what official sources say. Slay makes no claim that any trading counts toward anything.
+- [Slay Agents](https://www.slay.money/hip4-agents): a separate, hosted, rules-based maker bot for HIP-4. It is not this skill, and it is opening to a few accounts first.
 
 ## Before you trade
 
