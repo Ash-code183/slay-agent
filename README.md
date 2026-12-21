@@ -39,7 +39,7 @@ Tools: `search_markets`, `get_order_book`, `get_quote` (no key); `practice_buy`,
 - [Hyperliquid HIP-4 fees](https://www.slay.money/hyperliquid-hip4-fees)
 - [Hyperliquid builder codes and referral codes](https://www.slay.money/hyperliquid-builder-codes-referral-codes): what each does, and what Slay sets and charges.
 - [Is there a HIP-4 airdrop?](https://www.slay.money/hip4-airdrop): what official sources say. Slay makes no claim that any trading counts toward anything.
-- [Slay Agents](https://www.slay.money/hip4-agents): a separate, hosted, rules-based maker bot for HIP-4. It is not this skill, and it is opening to a few accounts first.
+- [Slay Agents](https://www.slay.money/hip4-agents): a separate, hosted, rules-based maker bot for HIP-4. It is not this skill. It has a small number of agent slots.
 
 ## Before you trade
 
